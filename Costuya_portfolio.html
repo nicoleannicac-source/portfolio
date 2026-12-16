@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Student Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f5fa;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #102b4e;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header h3 {
+            color: #e5bd64;
+            font-weight: normal;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        nav {
+            background-color: #183b65;
+            text-align: center;
+            padding: 13px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #e5bd64;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #102b4e;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e5bd64;
+            padding-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #102b4e;
+            color: white;
+        }
+
+        input:not([type="checkbox"]) {
+            width: 100%;
+            padding: 11px;
+            margin: 6px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 6px;
+        }
+
+        button {
+            padding: 11px 22px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .submit {
+            background-color: #102b4e;
+            color: white;
+        }
+
+        .reset {
+            background-color: #ddd;
+            color: #222;
+        }
+
+        footer {
+            background-color: #102b4e;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+    </style>
+</head>
+
+<body style="background-color: #f2f5fa;">
+
+    <!-- HEADER -->
+    <header>
+        <h1 style="color: #ffffff; text-align: center;">
+            NICOLE ANNICA O. COSTUYA
+        </h1>
+
+        <h3>BS COMPUTER SCIENCE STUDENT</h3>
+
+        <p>First Year | BSCS 1CSI | NEMSU</p>
+
+        <p>Welcome to My Personal Portfolio</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- ABOUT ME -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <!-- Personal introduction -->
+
+            <p>
+                Hello! My name is Nicole Annica O. Costuya
+                I am a first-year Bachelor of Science in
+                Computer Science student at NEMSU.
+                I am passionate about technology,
+                programming, and computer-related activities.
+                My goal is to become a skilled programmer
+                and successful IT professional in the future.
+                <strong>I believe in continuous learning</strong>
+                and <em>improving my knowledge and skills</em>
+                every day.
+            </p>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+            <h2>Educational Background</h2>
+
+            <p><strong>School:</strong> NEMSU</p>
+            <p><strong>Course:</strong> BS Computer Science</p>
+            <p><strong>Year Level:</strong> First Year</p>
+            <p><strong>Section:</strong> BSCS 1CSI</p>
+
+            <p>
+                <mark>My Academic Journey</mark>
+            </p>
+
+            <p>
+                Visit my school:
+                <a href="https://www.nemsu.edu.ph/"
+                   target="_blank">
+                    NEMSU Official Website
+                </a>
+            </p>
+        </section>
+
+        <!-- INTERESTS -->
+        <section id="interests">
+            <h2>My Interests and Hobbies</h2>
+
+            <ul>
+                <li>Programming and Coding</li>
+                <li>Web Development</li>
+                <li>Exploring New Technology</li>
+                <li>Playing Online Games</li>
+                <li>Learning Computer Skills</li>
+            </ul>
+        </section>
+
+        <!-- CLASS SCHEDULE -->
+        <section id="schedule">
+            <h2>My Class Schedule</h2>
+
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Day</th>
+                    <th>Time</th>
+                </tr>
+
+                <tr>
+                    <td>Introduction of Computing</td>
+                    <td>Monday</td>
+                    <td>7:30 AM - 9:00 AM</td>
+                </tr>
+
+                <tr>
+                    <td>Path-fit</td>
+                    <td>Tuesday</td>
+                    <td>2:00 P.M - 3:30 P.M</td>
+                </tr>
+
+                <tr>
+                    <td>CWTS</td>
+                    <td>Wednesday</td>
+                    <td>6:00 A.M - 9:00 A.M</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section id="contact">
+            <h2>Contact Information</h2>
+
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email">
+
+                <label>
+                    <input type="checkbox">
+                    I want to receive updates.
+                </label>
+
+                <br>
+
+                <button type="submit" class="submit">
+                    Submit
+                </button>
+
+                <button type="reset" class="reset">
+                    Reset
+                </button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nicole Annica O. Costuya</p>
+        <p>BSCS 1CSI | Student Portfolio</p>
+    </footer>
+
+</body>
+</html>
